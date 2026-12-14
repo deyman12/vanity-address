@@ -3,7 +3,7 @@ requires = ["setuptools>=68"]
 build-backend = "setuptools.build_meta"
 
 [project]
-name = "vanity-address"
+name = "btc-vanity-address"
 version = "1.0.0"
 description = "Generate Bitcoin addresses with a vanity prefix, with honest cost estimates. Offline."
 readme = "README.md"
